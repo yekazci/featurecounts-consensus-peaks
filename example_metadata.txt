@@ -1,0 +1,9 @@
+Sample	Group
+S01	control
+S02	control
+S03	control
+S04	control
+S05	treatment_A
+S06	treatment_A
+S07	treatment_B
+S08	treatment_B

@@ -1,0 +1,17 @@
+# Ignore everything, then allow this pipeline's own files by name.
+#
+# Why an explicit allow-list rather than a list of things to exclude: every run
+# writes its output INTO this directory, as <out_dir>/ holding a SAF file, a
+# count matrix and a log. A deny-list has to anticipate every output name a
+# user might choose. This way a run's output cannot be committed by accident,
+# and adding a file to the repository is a deliberate act.
+#
+# Note that `*` matches dotfiles too, so .gitignore itself needs allowing or
+# `git add .gitignore` is refused in a fresh repository.
+
+*
+
+!.gitignore
+!README.md
+!run_featurecounts.sh
+!example_metadata.txt
